@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的信息看板</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">PERSONAL INFO DASHBOARD</p>
+      <h1>我的信息看板</h1>
+    </div>
+    <a class="source-link" href="https://pl99y.github.io/infograb/" target="_blank" rel="noopener noreferrer">数据来源</a>
+  </header>
+
+  <main class="container">
+    <section class="meta" aria-live="polite">
+      <span id="updatedAt">正在加载数据…</span>
+      <span id="stats"></span>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="板块">
+      <button class="tab is-active" type="button" data-tab="news" role="tab" aria-selected="true">新闻流</button>
+      <button class="tab" type="button" data-tab="hotsearch" role="tab" aria-selected="false">热搜</button>
+    </nav>
+
+    <div class="search-row">
+      <label class="sr-only" for="search">筛选当前列表</label>
+      <input id="search" type="search" placeholder="输入关键词筛选…" autocomplete="off">
+    </div>
+
+    <section id="panel" class="panel" aria-live="polite">
+      <div class="empty">正在加载…</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>数据来自 <a href="https://pl99y.github.io/infograb/" target="_blank" rel="noopener noreferrer">Info Grabber</a> 的公开数据文件，仅用于个人学习展示；原始来源见各条链接。</p>
+    <p>本页面由 GitHub Actions 定时更新。</p>
+  </footer>
+
+  <noscript>
+    <p class="noscript">这个页面需要 JavaScript 才能显示数据。</p>
+  </noscript>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
