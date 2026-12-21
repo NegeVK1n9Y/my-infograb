@@ -9,14 +9,8 @@
 
 ## 数据来源
 
-数据取自 [Info Grabber](https://pl99y.github.io/infograb/) 的公开数据文件：
-
 - `data/news_timeline_latest.json`（新闻流）
 - `data/news_hotsearch_latest.json`（热搜）
-
-该站点是 JavaScript 渲染的静态页面，直接抓 HTML 只能拿到空框架，所以这里请求的是它实际
-使用的数据文件。项目只取这两个板块，页面上注明来源。若打算长期公开运行，建议先和朋友
-打个招呼，或之后把数据源换成自己的公开来源。
 
 ## 目录结构
 
@@ -29,20 +23,6 @@ docs/app.js                        页面逻辑
 docs/data/latest.json              生成的数据（会被 Actions 更新）
 .github/workflows/update.yml       定时任务
 ```
-
-## 本地运行
-
-环境：Python 3.11（当前机器已有）。
-
-```powershell
-py -m pip install -r requirements.txt
-py fetch_data.py
-py -m http.server 8000 --directory docs
-```
-
-然后打开 <http://localhost:8000/> 查看页面。
-
-不要直接双击 `docs/index.html`，浏览器会拦截 `file://` 页面读取本地 JSON 的请求。
 
 ## 首次发布到 GitHub
 
