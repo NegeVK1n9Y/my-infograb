@@ -1,10 +1,122 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:08:45+00:00",
+  "generated_at": "2026-12-25T07:31:35+00:00",
   "source_page": "https://pl99y.github.io/infograb/",
   "news": {
-    "source_updated_at": "2026-12-25T06:02:35.078639+00:00",
+    "source_updated_at": "2026-12-25T07:17:34.249111+00:00",
     "items": [
+      {
+        "title": "韩国海关疑遭AI网攻 约86万旅客个资或外泄",
+        "url": "https://www.zaobao.com.sg/news/world/story20261225-10205000",
+        "source": "联合早报",
+        "channel": "国际",
+        "published_at": "2026-12-25T07:17:05+00:00"
+      },
+      {
+        "title": "AI網絡攻擊頻生竟帶旺打印機 Xerox股價一周翻倍 HP柯達齊大漲",
+        "url": "https://www.hk01.com/即時國際/60425779/ai網絡攻擊頻生竟帶旺打印機-xerox股價一周翻倍-hp柯達齊大漲",
+        "source": "香港01",
+        "channel": "即時國際",
+        "published_at": "2026-12-25T07:16:49+00:00"
+      },
+      {
+        "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
+        "url": "https://www.hk01.com/即時國際/60425782/方舟投資為何拋售英偉達-女股神-兩度爆買台積電背後關鍵信號",
+        "source": "香港01",
+        "channel": "即時國際",
+        "published_at": "2026-12-25T07:15:59+00:00"
+      },
+      {
+        "title": "美國4女MMA扯髮互毆 場面失控打至半裸 保安介入仍未停｜有片",
+        "url": "https://www.hk01.com/即時國際/60425787/美國4女mma扯髮互毆-場面失控打至半裸-保安介入仍未停-有片",
+        "source": "香港01",
+        "channel": "即時國際",
+        "published_at": "2026-12-25T07:09:11+00:00"
+      },
+      {
+        "title": "字节大模型原负责人吴永辉据报将离职返回硅谷",
+        "url": "https://www.zaobao.com.sg/news/china/story20261225-10204999",
+        "source": "联合早报",
+        "channel": "中国",
+        "published_at": "2026-12-25T07:07:13+00:00"
+      },
+      {
+        "title": "特朗普重曬與史泰龍合照 右手貼膠布再惹健康揣測",
+        "url": "https://www.hk01.com/即時國際/60425780/特朗普重曬與史泰龍合照-右手貼膠布再惹健康揣測",
+        "source": "香港01",
+        "channel": "即時國際",
+        "published_at": "2026-12-25T07:00:43+00:00"
+      },
+      {
+        "title": "人口持续减少 马斯克再警告：日本正走向衰亡",
+        "url": "https://www.zaobao.com.sg/news/world/story20261225-10204967",
+        "source": "联合早报",
+        "channel": "国际",
+        "published_at": "2026-12-25T06:50:09+00:00"
+      },
+      {
+        "title": "機場停機坪接駁小巴急煞車 9名機場職員受傷送院",
+        "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261225/s00001/1798179799406/%e6%a9%9f%e5%a0%b4%e5%81%9c%e6%a9%9f%e5%9d%aa%e6%8e%a5%e9%a7%81%e5%b0%8f%e5%b7%b4%e6%80%a5%e7%85%9e%e8%bb%8a-9%e5%90%8d%e6%a9%9f%e5%a0%b4%e8%81%b7%e5%93%a1%e5%8f%97%e5%82%b7%e9%80%81%e9%99%a2",
+        "source": "明报",
+        "channel": "港闻",
+        "published_at": "2026-12-25T06:44:53+00:00"
+      },
+      {
+        "title": "黃大仙七旬翁失蹤8日 於獅子山尋回證實不治",
+        "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261225/s00001/1798178769921/%e9%bb%83%e5%a4%a7%e4%bb%99%e4%b8%83%e6%97%ac%e7%bf%81%e5%a4%b1%e8%b9%a48%e6%97%a5-%e6%96%bc%e7%8d%85%e5%ad%90%e5%b1%b1%e5%b0%8b%e5%9b%9e%e8%ad%89%e5%af%a6%e4%b8%8d%e6%b2%bb",
+        "source": "明报",
+        "channel": "港闻",
+        "published_at": "2026-12-25T06:42:29+00:00"
+      },
+      {
+        "title": "人民日报评美晶片管制：外部打压将成为中国科技突破的阶梯",
+        "url": "https://www.zaobao.com.sg/news/china/story20261225-10204946",
+        "source": "联合早报",
+        "channel": "中国",
+        "published_at": "2026-12-25T06:28:30+00:00"
+      },
+      {
+        "title": "民调：AI成2028选战包袱 美选民更倾向“零接触”候选人",
+        "url": "https://www.zaobao.com.sg/news/world/story20261225-10204922",
+        "source": "联合早报",
+        "channel": "国际",
+        "published_at": "2026-12-25T06:26:35+00:00"
+      },
+      {
+        "title": "悉尼迎2012年以來最寒冷聖誕 狂風暴雨致數千戶停電",
+        "url": "https://news.mingpao.com/ins/%e5%9c%8b%e9%9a%9b/article/20261225/s00005/1798179403895/%e6%82%89%e5%b0%bc%e8%bf%8e2012%e5%b9%b4%e4%bb%a5%e4%be%86%e6%9c%80%e5%af%92%e5%86%b7%e8%81%96%e8%aa%95-%e7%8b%82%e9%a2%a8%e6%9a%b4%e9%9b%a8%e8%87%b4%e6%95%b8%e5%8d%83%e6%88%b6%e5%81%9c%e9%9b%bb",
+        "source": "明报",
+        "channel": "国际",
+        "published_at": "2026-12-25T06:21:51+00:00"
+      },
+      {
+        "title": "中大深圳畢業生入職華為3個月墮樓亡 疑遭職場霸凌 校方清空「榮譽牆」惹議後致歉",
+        "url": "https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261225/s00004/1798179103207/%e4%b8%ad%e5%a4%a7%e6%b7%b1%e5%9c%b3%e7%95%a2%e6%a5%ad%e7%94%9f%e5%85%a5%e8%81%b7%e8%8f%af%e7%82%ba3%e5%80%8b%e6%9c%88%e5%a2%ae%e6%a8%93%e4%ba%a1-%e7%96%91%e9%81%ad%e8%81%b7%e5%a0%b4%e9%9c%b8%e5%87%8c-%e6%a0%a1%e6%96%b9%e6%b8%85%e7%a9%ba%e3%80%8c%e6%a6%ae%e8%ad%bd%e7%89%86%e3%80%8d%e6%83%b9%e8%ad%b0%e5%be%8c%e8%87%b4%e6%ad%89",
+        "source": "明报",
+        "channel": "两岸国际",
+        "published_at": "2026-12-25T06:11:35+00:00"
+      },
+      {
+        "title": "谢锋撰文回顾习特四次会晤 盼明年以“钉钉子”精神落实共识",
+        "url": "https://www.zaobao.com.sg/news/china/story20261225-10204734",
+        "source": "联合早报",
+        "channel": "中国",
+        "published_at": "2026-12-25T06:07:00+00:00"
+      },
+      {
+        "title": "美国晶片管制阴影笼罩 中国半导体股领跌",
+        "url": "https://www.zaobao.com.sg/news/china/story20261225-10204908",
+        "source": "联合早报",
+        "channel": "中国",
+        "published_at": "2026-12-25T06:06:03+00:00"
+      },
+      {
+        "title": "日本擬於太平洋推動稀土開發 料2031年可展開商業化生產",
+        "url": "https://www.hk01.com/即時國際/60425740/日本擬於太平洋推動稀土開發-料2031年可展開商業化生產",
+        "source": "香港01",
+        "channel": "即時國際",
+        "published_at": "2026-12-25T06:00:41+00:00"
+      },
       {
         "title": "七旬翁待上庭時昏迷 送院不治",
         "url": "https://news.mingpao.com/ins/%e6%b8%af%e8%81%9e/article/20261225/s00001/1798177790014/%e4%b8%83%e6%97%ac%e7%bf%81%e5%be%85%e4%b8%8a%e5%ba%ad%e6%99%82%e6%98%8f%e8%bf%b7-%e9%80%81%e9%99%a2%e4%b8%8d%e6%b2%bb",
@@ -417,429 +529,429 @@
         "source": "香港01",
         "channel": "即時國際",
         "published_at": "2026-12-24T20:02:43+00:00"
-      },
-      {
-        "title": "馬來西亞上調網絡安全威脅級別至「警戒」 多家銀行限制海外登入",
-        "url": "https://www.hk01.com/即時國際/60425664/馬來西亞上調網絡安全威脅級別至-警戒-多家銀行限制海外登入",
-        "source": "香港01",
-        "channel": "即時國際",
-        "published_at": "2026-12-24T19:14:37+00:00"
-      },
-      {
-        "title": "特朗普：將盡快簽署AI晶片管制法案 儘管可能引發諸多問題",
-        "url": "https://www.hk01.com/即時國際/60425667/特朗普-將盡快簽署ai晶片管制法案-儘管可能引發諸多問題",
-        "source": "香港01",
-        "channel": "即時國際",
-        "published_at": "2026-12-24T18:47:00+00:00"
       }
     ]
   },
   "hotsearch": {
-    "source_updated_at": "2026-12-25T06:02:54.358500+00:00",
+    "source_updated_at": "2026-12-25T07:17:56.939129+00:00",
     "items": [
       {
         "rank": 1,
-        "title": "后会友期大结局",
-        "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%A4%A7%E7%BB%93%E5%B1%80",
+        "title": "后会友期下期才是真结局",
+        "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%8B%E6%9C%9F%E6%89%8D%E6%98%AF%E7%9C%9F%E7%BB%93%E5%B1%80",
         "source": "微博热搜榜",
-        "metric": "302万"
+        "metric": "184万"
       },
       {
         "rank": 2,
         "title": "海底捞工作人员回应午餐肉像假的",
         "url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%9B%9E%E5%BA%94%E5%8D%88%E9%A4%90%E8%82%89%E5%83%8F%E5%81%87%E7%9A%84",
         "source": "微博热搜榜",
-        "metric": "176万"
+        "metric": "139万"
       },
       {
         "rank": 3,
-        "title": "城市更新让老百姓住得更舒心",
-        "url": "https://s.weibo.com/weibo?q=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%AE%A9%E8%80%81%E7%99%BE%E5%A7%93%E4%BD%8F%E5%BE%97%E6%9B%B4%E8%88%92%E5%BF%83",
+        "title": "国宝时刻",
+        "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%AE%9D%E6%97%B6%E5%88%BB",
         "source": "微博热搜榜",
-        "metric": "134万"
+        "metric": "104万"
       },
       {
         "rank": 4,
-        "title": "1.5cm肺结节2年后确诊肺癌",
-        "url": "https://s.weibo.com/weibo?q=1.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C",
+        "title": "我家门前贾鲁河",
+        "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%AE%B6%E9%97%A8%E5%89%8D%E8%B4%BE%E9%B2%81%E6%B2%B3",
         "source": "微博热搜榜",
-        "metric": "100万"
+        "metric": "86万"
       },
       {
         "rank": 5,
-        "title": "医院通报15岁少年做CT摔落后身亡",
-        "url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
+        "title": "海底捞称午餐肉事件会与当事人沟通",
+        "url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%A7%B0%E5%8D%88%E9%A4%90%E8%82%89%E4%BA%8B%E4%BB%B6%E4%BC%9A%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E6%B2%9F%E9%80%9A",
         "source": "微博热搜榜",
-        "metric": "68万"
+        "metric": "86万"
       },
       {
         "rank": 6,
-        "title": "许飞厉娜没和好",
-        "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD",
+        "title": "后会友期居然只有纯稚和好了",
+        "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%B1%85%E7%84%B6%E5%8F%AA%E6%9C%89%E7%BA%AF%E7%A8%9A%E5%92%8C%E5%A5%BD%E4%BA%86",
         "source": "微博热搜榜",
-        "metric": "66万"
+        "metric": "59万"
       },
       {
         "rank": 7,
-        "title": "京东2026年终奖公告",
-        "url": "https://s.weibo.com/weibo?q=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A",
+        "title": "王楚然把金晨拉到大家中间",
+        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%8A%8A%E9%87%91%E6%99%A8%E6%8B%89%E5%88%B0%E5%A4%A7%E5%AE%B6%E4%B8%AD%E9%97%B4",
         "source": "微博热搜榜",
         "metric": "58万"
       },
       {
         "rank": 8,
-        "title": "年终奖10万到账",
-        "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E7%BB%88%E5%A5%9610%E4%B8%87%E5%88%B0%E8%B4%A6",
+        "title": "王俊凯劲仔新年直播",
+        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%BF%8A%E5%87%AF%E5%8A%B2%E4%BB%94%E6%96%B0%E5%B9%B4%E7%9B%B4%E6%92%AD",
         "source": "微博热搜榜",
-        "metric": "58万"
+        "metric": "56万"
       },
       {
         "rank": 9,
-        "title": "谷爱凌雕像今后不再公开展示",
-        "url": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E9%9B%95%E5%83%8F%E4%BB%8A%E5%90%8E%E4%B8%8D%E5%86%8D%E5%85%AC%E5%BC%80%E5%B1%95%E7%A4%BA",
+        "title": "做CT摔落身亡15岁少年患恶性淋巴瘤",
+        "url": "https://s.weibo.com/weibo?q=%E5%81%9ACT%E6%91%94%E8%90%BD%E8%BA%AB%E4%BA%A115%E5%B2%81%E5%B0%91%E5%B9%B4%E6%82%A3%E6%81%B6%E6%80%A7%E6%B7%8B%E5%B7%B4%E7%98%A4",
+        "source": "微博热搜榜",
+        "metric": "52万"
+      },
+      {
+        "rank": 10,
+        "title": "1.5cm肺结节2年后确诊肺癌",
+        "url": "https://s.weibo.com/weibo?q=1.5cm%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E5%90%8E%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C",
+        "source": "微博热搜榜",
+        "metric": "52万"
+      },
+      {
+        "rank": 11,
+        "title": "医院通报15岁少年做CT摔落后身亡",
+        "url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
+        "source": "微博热搜榜",
+        "metric": "52万"
+      },
+      {
+        "rank": 12,
+        "title": "医生回应肺结节2年未体检确诊肺癌",
+        "url": "https://s.weibo.com/weibo?q=%E5%8C%BB%E7%94%9F%E5%9B%9E%E5%BA%94%E8%82%BA%E7%BB%93%E8%8A%822%E5%B9%B4%E6%9C%AA%E4%BD%93%E6%A3%80%E7%A1%AE%E8%AF%8A%E8%82%BA%E7%99%8C",
+        "source": "微博热搜榜",
+        "metric": "52万"
+      },
+      {
+        "rank": 13,
+        "title": "马天宇张萌居然没和好",
+        "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD",
+        "source": "微博热搜榜",
+        "metric": "51万"
+      },
+      {
+        "rank": 14,
+        "title": "金晨团队让她不要再提节目了",
+        "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86",
+        "source": "微博热搜榜",
+        "metric": "51万"
+      },
+      {
+        "rank": 15,
+        "title": "许飞厉娜没和好",
+        "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD",
+        "source": "微博热搜榜",
+        "metric": "51万"
+      },
+      {
+        "rank": 16,
+        "title": "青稚白小纯十指相扣",
+        "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8D%81%E6%8C%87%E7%9B%B8%E6%89%A3",
+        "source": "微博热搜榜",
+        "metric": "51万"
+      },
+      {
+        "rank": 17,
+        "title": "新娘姓主父全国仅3000人",
+        "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%A8%98%E5%A7%93%E4%B8%BB%E7%88%B6%E5%85%A8%E5%9B%BD%E4%BB%853000%E4%BA%BA",
+        "source": "微博热搜榜",
+        "metric": "50万"
+      },
+      {
+        "rank": 18,
+        "title": "午餐肉小姐",
+        "url": "https://s.weibo.com/weibo?q=%E5%8D%88%E9%A4%90%E8%82%89%E5%B0%8F%E5%A7%90",
+        "source": "微博热搜榜",
+        "metric": "50万"
+      },
+      {
+        "rank": 19,
+        "title": "小纯bxc",
+        "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%BA%AFbxc",
         "source": "微博热搜榜",
         "metric": "49万"
       },
       {
-        "rank": 10,
-        "title": "美国孕妇吸毒后身体歪曲似丧尸",
-        "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%AD%95%E5%A6%87%E5%90%B8%E6%AF%92%E5%90%8E%E8%BA%AB%E4%BD%93%E6%AD%AA%E6%9B%B2%E4%BC%BC%E4%B8%A7%E5%B0%B8",
-        "source": "微博热搜榜",
-        "metric": "40万"
-      },
-      {
-        "rank": 11,
-        "title": "马天宇张萌居然没和好",
-        "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD",
-        "source": "微博热搜榜",
-        "metric": "40万"
-      },
-      {
-        "rank": 12,
-        "title": "王楚然把金晨拉到大家中间",
-        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%8A%8A%E9%87%91%E6%99%A8%E6%8B%89%E5%88%B0%E5%A4%A7%E5%AE%B6%E4%B8%AD%E9%97%B4",
-        "source": "微博热搜榜",
-        "metric": "39万"
-      },
-      {
-        "rank": 13,
-        "title": "白小纯青稚花田拥抱和解",
-        "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E8%8A%B1%E7%94%B0%E6%8B%A5%E6%8A%B1%E5%92%8C%E8%A7%A3",
-        "source": "微博热搜榜",
-        "metric": "38万"
-      },
-      {
-        "rank": 14,
-        "title": "华为称网传霸凌严重失实",
-        "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E7%A7%B0%E7%BD%91%E4%BC%A0%E9%9C%B8%E5%87%8C%E4%B8%A5%E9%87%8D%E5%A4%B1%E5%AE%9E",
-        "source": "微博热搜榜",
-        "metric": "38万"
-      },
-      {
-        "rank": 15,
-        "title": "文吉儿疑似对厉娜说你好意思吗",
-        "url": "https://s.weibo.com/weibo?q=%E6%96%87%E5%90%89%E5%84%BF%E7%96%91%E4%BC%BC%E5%AF%B9%E5%8E%89%E5%A8%9C%E8%AF%B4%E4%BD%A0%E5%A5%BD%E6%84%8F%E6%80%9D%E5%90%97",
-        "source": "微博热搜榜",
-        "metric": "37万"
-      },
-      {
-        "rank": 16,
-        "title": "华为供应商被虐到崩溃",
-        "url": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA%E4%BE%9B%E5%BA%94%E5%95%86%E8%A2%AB%E8%99%90%E5%88%B0%E5%B4%A9%E6%BA%83",
-        "source": "微博热搜榜",
-        "metric": "36万"
-      },
-      {
-        "rank": 17,
-        "title": "金晨团队让她不要再提节目了",
-        "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E5%9B%A2%E9%98%9F%E8%AE%A9%E5%A5%B9%E4%B8%8D%E8%A6%81%E5%86%8D%E6%8F%90%E8%8A%82%E7%9B%AE%E4%BA%86",
-        "source": "微博热搜榜",
-        "metric": "35万"
-      },
-      {
-        "rank": 18,
-        "title": "山东一新娘名为主父洪静",
-        "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E4%B8%80%E6%96%B0%E5%A8%98%E5%90%8D%E4%B8%BA%E4%B8%BB%E7%88%B6%E6%B4%AA%E9%9D%99",
-        "source": "微博热搜榜",
-        "metric": "35万"
-      },
-      {
-        "rank": 19,
-        "title": "王者荣耀 梦江南无双皮肤",
-        "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80+%E6%A2%A6%E6%B1%9F%E5%8D%97%E6%97%A0%E5%8F%8C%E7%9A%AE%E8%82%A4",
-        "source": "微博热搜榜",
-        "metric": "34万"
-      },
-      {
         "rank": 20,
-        "title": "柯洁称职业棋手经验价值趋零",
-        "url": "https://s.weibo.com/weibo?q=%E6%9F%AF%E6%B4%81%E7%A7%B0%E8%81%8C%E4%B8%9A%E6%A3%8B%E6%89%8B%E7%BB%8F%E9%AA%8C%E4%BB%B7%E5%80%BC%E8%B6%8B%E9%9B%B6",
+        "title": "AI的发展速度被严重低估了",
+        "url": "https://s.weibo.com/weibo?q=AI%E7%9A%84%E5%8F%91%E5%B1%95%E9%80%9F%E5%BA%A6%E8%A2%AB%E4%B8%A5%E9%87%8D%E4%BD%8E%E4%BC%B0%E4%BA%86",
         "source": "微博热搜榜",
-        "metric": "34万"
+        "metric": "48万"
       },
       {
         "rank": 1,
         "title": "大食物观 让中国餐桌更丰盛",
         "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82+%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "790.40万"
+        "metric": "790.49万"
       },
       {
         "rank": 2,
-        "title": "海底捞回应“午餐肉是假的”争议",
-        "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%9B%9E%E5%BA%94%E2%80%9C%E5%8D%88%E9%A4%90%E8%82%89%E6%98%AF%E5%81%87%E7%9A%84%E2%80%9D%E4%BA%89%E8%AE%AE&sa=fyb_news&rsv_dl=fyb_news",
+        "title": "研究生培养新方式来了",
+        "url": "https://www.baidu.com/s?wd=%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB%E6%96%B0%E6%96%B9%E5%BC%8F%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "780.81万"
+        "metric": "780.95万"
+      },
+      {
+        "rank": 3,
+        "title": "今年最火小生意两个月赚了上千万",
+        "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度实时热点",
+        "metric": "771.37万"
       },
       {
         "rank": 4,
         "title": "城市更新近4.8万个项目落地",
         "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "761.78万"
+        "metric": "761.64万"
       },
       {
         "rank": 5,
         "title": "马斯克：日本正在走向衰亡",
         "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "752.10万"
-      },
-      {
-        "rank": 6,
-        "title": "马天宇给张萌写信选择不继续",
-        "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%BB%99%E5%BC%A0%E8%90%8C%E5%86%99%E4%BF%A1%E9%80%89%E6%8B%A9%E4%B8%8D%E7%BB%A7%E7%BB%AD&sa=fyb_news&rsv_dl=fyb_news",
-        "source": "百度实时热点",
-        "metric": "742.52万"
+        "metric": "751.97万"
       },
       {
         "rank": 7,
-        "title": "22岁女生痛经连吃6年布洛芬肾坏了",
-        "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "title": "骗了700万人的视频 作者被抓了",
+        "url": "https://www.baidu.com/s?wd=%E9%AA%97%E4%BA%86700%E4%B8%87%E4%BA%BA%E7%9A%84%E8%A7%86%E9%A2%91+%E4%BD%9C%E8%80%85%E8%A2%AB%E6%8A%93%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "733.13万"
+        "metric": "733.04万"
+      },
+      {
+        "rank": 8,
+        "title": "“电子产品之母”爆发 价格大涨",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%88%86%E5%8F%91+%E4%BB%B7%E6%A0%BC%E5%A4%A7%E6%B6%A8&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度实时热点",
+        "metric": "723.71万"
       },
       {
         "rank": 9,
-        "title": "东北几乎全“紫”了",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%87%A0%E4%B9%8E%E5%85%A8%E2%80%9C%E7%B4%AB%E2%80%9D%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "title": "京东2026年终奖公告",
+        "url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "713.95万"
+        "metric": "713.59万"
       },
       {
         "rank": 10,
         "title": "许飞厉娜不和好",
         "url": "https://www.baidu.com/s?wd=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%B8%8D%E5%92%8C%E5%A5%BD&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "704.17万"
+        "metric": "704.08万"
       },
       {
         "rank": 11,
-        "title": "“电子产品之母”爆发 价格大涨",
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%88%86%E5%8F%91+%E4%BB%B7%E6%A0%BC%E5%A4%A7%E6%B6%A8&sa=fyb_news&rsv_dl=fyb_news",
+        "title": "A股收盘：双创指数震荡走低均跌超2%",
+        "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E5%8F%8C%E5%88%9B%E6%8C%87%E6%95%B0%E9%9C%87%E8%8D%A1%E8%B5%B0%E4%BD%8E%E5%9D%87%E8%B7%8C%E8%B6%852%25&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "694.41万"
+        "metric": "695.28万"
       },
       {
         "rank": 12,
         "title": "“没挣到钱不带对象不准回”系恶搞",
         "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B2%A1%E6%8C%A3%E5%88%B0%E9%92%B1%E4%B8%8D%E5%B8%A6%E5%AF%B9%E8%B1%A1%E4%B8%8D%E5%87%86%E5%9B%9E%E2%80%9D%E7%B3%BB%E6%81%B6%E6%90%9E&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "685.12万"
+        "metric": "685.52万"
       },
       {
         "rank": 13,
-        "title": "“马车专业刚毕业 汽车已来了”",
-        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
-        "source": "百度实时热点",
-        "metric": "675.13万"
-      },
-      {
-        "rank": 14,
-        "title": "金晨 午餐肉怎么这么像假的",
-        "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%99%A8+%E5%8D%88%E9%A4%90%E8%82%89%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%83%8F%E5%81%87%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
-        "source": "百度实时热点",
-        "metric": "666.66万"
-      },
-      {
-        "rank": 15,
         "title": "沈阳保洁大叔被上海冷到 直呼受不了",
         "url": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E8%A2%AB%E4%B8%8A%E6%B5%B7%E5%86%B7%E5%88%B0+%E7%9B%B4%E5%91%BC%E5%8F%97%E4%B8%8D%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "656.66万"
+        "metric": "675.87万"
+      },
+      {
+        "rank": 14,
+        "title": "东北几乎全“紫”了",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%87%A0%E4%B9%8E%E5%85%A8%E2%80%9C%E7%B4%AB%E2%80%9D%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度实时热点",
+        "metric": "665.54万"
+      },
+      {
+        "rank": 15,
+        "title": "“马车专业刚毕业 汽车已来了”",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度实时热点",
+        "metric": "657.15万"
       },
       {
         "rank": 16,
-        "title": "王自健回应瘦脱相：帅哥不好演",
-        "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E8%87%AA%E5%81%A5%E5%9B%9E%E5%BA%94%E7%98%A6%E8%84%B1%E7%9B%B8%EF%BC%9A%E5%B8%85%E5%93%A5%E4%B8%8D%E5%A5%BD%E6%BC%94&sa=fyb_news&rsv_dl=fyb_news",
+        "title": "律师解读起底社保挂靠代缴",
+        "url": "https://www.baidu.com/s?wd=%E5%BE%8B%E5%B8%88%E8%A7%A3%E8%AF%BB%E8%B5%B7%E5%BA%95%E7%A4%BE%E4%BF%9D%E6%8C%82%E9%9D%A0%E4%BB%A3%E7%BC%B4&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "646.31万"
+        "metric": "646.61万"
       },
       {
-        "rank": 18,
+        "rank": 17,
         "title": "爱吃甜椒的天塌了",
         "url": "https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E7%94%9C%E6%A4%92%E7%9A%84%E5%A4%A9%E5%A1%8C%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "628.62万"
+        "metric": "637.97万"
+      },
+      {
+        "rank": 18,
+        "title": "人社部澄清：这些APP都是骗钱的",
+        "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E7%A4%BE%E9%83%A8%E6%BE%84%E6%B8%85%EF%BC%9A%E8%BF%99%E4%BA%9BAPP%E9%83%BD%E6%98%AF%E9%AA%97%E9%92%B1%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度实时热点",
+        "metric": "628.60万"
       },
       {
         "rank": 19,
-        "title": "男子钓鱼发现青铜器 主动上交博物馆",
-        "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E9%92%93%E9%B1%BC%E5%8F%91%E7%8E%B0%E9%9D%92%E9%93%9C%E5%99%A8+%E4%B8%BB%E5%8A%A8%E4%B8%8A%E4%BA%A4%E5%8D%9A%E7%89%A9%E9%A6%86&sa=fyb_news&rsv_dl=fyb_news",
-        "source": "百度实时热点",
-        "metric": "617.65万"
-      },
-      {
-        "rank": 20,
         "title": "年底窃贼专挑这几种房子下手",
         "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E5%BA%95%E7%AA%83%E8%B4%BC%E4%B8%93%E6%8C%91%E8%BF%99%E5%87%A0%E7%A7%8D%E6%88%BF%E5%AD%90%E4%B8%8B%E6%89%8B&sa=fyb_news&rsv_dl=fyb_news",
         "source": "百度实时热点",
-        "metric": "608.64万"
+        "metric": "618.01万"
+      },
+      {
+        "rank": 20,
+        "title": "厉娜哭到崩溃",
+        "url": "https://www.baidu.com/s?wd=%E5%8E%89%E5%A8%9C%E5%93%AD%E5%88%B0%E5%B4%A9%E6%BA%83&sa=fyb_news&rsv_dl=fyb_news",
+        "source": "百度实时热点",
+        "metric": "607.91万"
       },
       {
         "rank": 1,
         "title": "小奶酪甜品节爽吃测评",
         "url": "https://www.douyin.com/search/%E5%B0%8F%E5%A5%B6%E9%85%AA%E7%94%9C%E5%93%81%E8%8A%82%E7%88%BD%E5%90%83%E6%B5%8B%E8%AF%84",
         "source": "抖音热搜榜",
-        "metric": "1123.0万"
+        "metric": "1213.6万"
       },
       {
         "rank": 2,
-        "title": "北民大四学生回应高速救火",
-        "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB",
+        "title": "鸣潮二创已经卷到做电影了",
+        "url": "https://www.douyin.com/search/%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86",
         "source": "抖音热搜榜",
-        "metric": "1110.2万"
+        "metric": "1211.2万"
       },
       {
         "rank": 3,
         "title": "全国城市更新项目近4.8万个",
         "url": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E9%A1%B9%E7%9B%AE%E8%BF%914.8%E4%B8%87%E4%B8%AA",
         "source": "抖音热搜榜",
-        "metric": "1108.3万"
+        "metric": "1107.3万"
       },
       {
         "rank": 4,
-        "title": "喜欢的从来不是穿搭而是感觉",
-        "url": "https://www.douyin.com/search/%E5%96%9C%E6%AC%A2%E7%9A%84%E4%BB%8E%E6%9D%A5%E4%B8%8D%E6%98%AF%E7%A9%BF%E6%90%AD%E8%80%8C%E6%98%AF%E6%84%9F%E8%A7%89",
+        "title": "北民大四学生回应高速救火",
+        "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB",
         "source": "抖音热搜榜",
-        "metric": "1103.4万"
+        "metric": "1093.0万"
       },
       {
         "rank": 5,
-        "title": "鸣潮二创已经卷到做电影了",
-        "url": "https://www.douyin.com/search/%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86",
+        "title": "全网都在找豆包做年度总结",
+        "url": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E9%83%BD%E5%9C%A8%E6%89%BE%E8%B1%86%E5%8C%85%E5%81%9A%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93",
         "source": "抖音热搜榜",
-        "metric": "1048.1万"
+        "metric": "1032.1万"
       },
       {
         "rank": 6,
-        "title": "临时停火前夕俄乌多线激战",
-        "url": "https://www.douyin.com/search/%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%95%E4%BF%84%E4%B9%8C%E5%A4%9A%E7%BA%BF%E6%BF%80%E6%88%98",
+        "title": "一颗赤子心去看更大的世界",
+        "url": "https://www.douyin.com/search/%E4%B8%80%E9%A2%97%E8%B5%A4%E5%AD%90%E5%BF%83%E5%8E%BB%E7%9C%8B%E6%9B%B4%E5%A4%A7%E7%9A%84%E4%B8%96%E7%95%8C",
         "source": "抖音热搜榜",
-        "metric": "1036.0万"
+        "metric": "1031.8万"
       },
       {
         "rank": 7,
-        "title": "尼克斯4年2.2亿续约唐斯",
-        "url": "https://www.douyin.com/search/%E5%B0%BC%E5%85%8B%E6%96%AF4%E5%B9%B42.2%E4%BA%BF%E7%BB%AD%E7%BA%A6%E5%94%90%E6%96%AF",
-        "source": "抖音热搜榜",
-        "metric": "926.9万"
-      },
-      {
-        "rank": 8,
         "title": "我的年度美味结算画面",
         "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E7%BE%8E%E5%91%B3%E7%BB%93%E7%AE%97%E7%94%BB%E9%9D%A2",
         "source": "抖音热搜榜",
-        "metric": "925.6万"
+        "metric": "918.9万"
+      },
+      {
+        "rank": 8,
+        "title": "蒙古国11省遭遇白灾极端天气",
+        "url": "https://www.douyin.com/search/%E8%92%99%E5%8F%A4%E5%9B%BD11%E7%9C%81%E9%81%AD%E9%81%87%E7%99%BD%E7%81%BE%E6%9E%81%E7%AB%AF%E5%A4%A9%E6%B0%94",
+        "source": "抖音热搜榜",
+        "metric": "897.9万"
       },
       {
         "rank": 9,
         "title": "燕云十六声二周年开启",
         "url": "https://www.douyin.com/search/%E7%87%95%E4%BA%91%E5%8D%81%E5%85%AD%E5%A3%B0%E4%BA%8C%E5%91%A8%E5%B9%B4%E5%BC%80%E5%90%AF",
         "source": "抖音热搜榜",
-        "metric": "921.4万"
+        "metric": "889.0万"
       },
       {
         "rank": 10,
-        "title": "孟加拉国官宣采购歼10CE",
-        "url": "https://www.douyin.com/search/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E5%AE%98%E5%AE%A3%E9%87%87%E8%B4%AD%E6%AD%BC10CE",
+        "title": "用一篇长文回顾我的2026",
+        "url": "https://www.douyin.com/search/%E7%94%A8%E4%B8%80%E7%AF%87%E9%95%BF%E6%96%87%E5%9B%9E%E9%A1%BE%E6%88%91%E7%9A%842026",
         "source": "抖音热搜榜",
-        "metric": "916.3万"
+        "metric": "862.4万"
       },
       {
         "rank": 11,
-        "title": "新聊斋师徒默契直线升温",
-        "url": "https://www.douyin.com/search/%E6%96%B0%E8%81%8A%E6%96%8B%E5%B8%88%E5%BE%92%E9%BB%98%E5%A5%91%E7%9B%B4%E7%BA%BF%E5%8D%87%E6%B8%A9",
+        "title": "查看你的抖音2026年度回忆",
+        "url": "https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86",
         "source": "抖音热搜榜",
-        "metric": "916.2万"
+        "metric": "809.4万"
       },
       {
         "rank": 12,
-        "title": "BLG官宣BIN续约至2028年",
-        "url": "https://www.douyin.com/search/BLG%E5%AE%98%E5%AE%A3BIN%E7%BB%AD%E7%BA%A6%E8%87%B32028%E5%B9%B4",
+        "title": "临时停火前夕俄乌多线激战",
+        "url": "https://www.douyin.com/search/%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%95%E4%BF%84%E4%B9%8C%E5%A4%9A%E7%BA%BF%E6%BF%80%E6%88%98",
         "source": "抖音热搜榜",
-        "metric": "912.4万"
+        "metric": "799.7万"
       },
       {
         "rank": 13,
-        "title": "虞书欣用天赋告别云初",
-        "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%94%A8%E5%A4%A9%E8%B5%8B%E5%91%8A%E5%88%AB%E4%BA%91%E5%88%9D",
-        "source": "抖音热搜榜",
-        "metric": "908.4万"
-      },
-      {
-        "rank": 14,
         "title": "你一定觉得我坏",
         "url": "https://www.douyin.com/search/%E4%BD%A0%E4%B8%80%E5%AE%9A%E8%A7%89%E5%BE%97%E6%88%91%E5%9D%8F",
         "source": "抖音热搜榜",
-        "metric": "900.4万"
+        "metric": "784.2万"
+      },
+      {
+        "rank": 14,
+        "title": "BLG官宣BIN续约至2028年",
+        "url": "https://www.douyin.com/search/BLG%E5%AE%98%E5%AE%A3BIN%E7%BB%AD%E7%BA%A6%E8%87%B32028%E5%B9%B4",
+        "source": "抖音热搜榜",
+        "metric": "778.3万"
       },
       {
         "rank": 15,
-        "title": "杰伦布朗签约安踏达成多年合作",
-        "url": "https://www.douyin.com/search/%E6%9D%B0%E4%BC%A6%E5%B8%83%E6%9C%97%E7%AD%BE%E7%BA%A6%E5%AE%89%E8%B8%8F%E8%BE%BE%E6%88%90%E5%A4%9A%E5%B9%B4%E5%90%88%E4%BD%9C",
+        "title": "虞书欣用天赋告别云初",
+        "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%94%A8%E5%A4%A9%E8%B5%8B%E5%91%8A%E5%88%AB%E4%BA%91%E5%88%9D",
         "source": "抖音热搜榜",
-        "metric": "897.7万"
+        "metric": "778.0万"
       },
       {
         "rank": 16,
-        "title": "让AI给你写一封信",
-        "url": "https://www.douyin.com/search/%E8%AE%A9AI%E7%BB%99%E4%BD%A0%E5%86%99%E4%B8%80%E5%B0%81%E4%BF%A1",
+        "title": "尼克斯4年2.2亿续约唐斯",
+        "url": "https://www.douyin.com/search/%E5%B0%BC%E5%85%8B%E6%96%AF4%E5%B9%B42.2%E4%BA%BF%E7%BB%AD%E7%BA%A6%E5%94%90%E6%96%AF",
         "source": "抖音热搜榜",
-        "metric": "884.6万"
+        "metric": "777.7万"
       },
       {
         "rank": 17,
-        "title": "孙悦喊你交年度答卷",
-        "url": "https://www.douyin.com/search/%E5%AD%99%E6%82%A6%E5%96%8A%E4%BD%A0%E4%BA%A4%E5%B9%B4%E5%BA%A6%E7%AD%94%E5%8D%B7",
+        "title": "吴克群陪刘德文护送老兵回家",
+        "url": "https://www.douyin.com/search/%E5%90%B4%E5%85%8B%E7%BE%A4%E9%99%AA%E5%88%98%E5%BE%B7%E6%96%87%E6%8A%A4%E9%80%81%E8%80%81%E5%85%B5%E5%9B%9E%E5%AE%B6",
         "source": "抖音热搜榜",
-        "metric": "884.5万"
+        "metric": "777.2万"
       },
       {
         "rank": 18,
-        "title": "谁家的小狗在拦路",
-        "url": "https://www.douyin.com/search/%E8%B0%81%E5%AE%B6%E7%9A%84%E5%B0%8F%E7%8B%97%E5%9C%A8%E6%8B%A6%E8%B7%AF",
+        "title": "孙悦喊你交年度答卷",
+        "url": "https://www.douyin.com/search/%E5%AD%99%E6%82%A6%E5%96%8A%E4%BD%A0%E4%BA%A4%E5%B9%B4%E5%BA%A6%E7%AD%94%E5%8D%B7",
         "source": "抖音热搜榜",
-        "metric": "880.0万"
+        "metric": "777.1万"
       },
       {
         "rank": 19,
-        "title": "浙大孙俊涵发布JEPA最新成果",
-        "url": "https://www.douyin.com/search/%E6%B5%99%E5%A4%A7%E5%AD%99%E4%BF%8A%E6%B6%B5%E5%8F%91%E5%B8%83JEPA%E6%9C%80%E6%96%B0%E6%88%90%E6%9E%9C",
+        "title": "孟加拉国官宣采购歼10CE",
+        "url": "https://www.douyin.com/search/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E5%AE%98%E5%AE%A3%E9%87%87%E8%B4%AD%E6%AD%BC10CE",
         "source": "抖音热搜榜",
-        "metric": "862.5万"
+        "metric": "775.6万"
       },
       {
         "rank": 20,
-        "title": "再见了离去的2026",
-        "url": "https://www.douyin.com/search/%E5%86%8D%E8%A7%81%E4%BA%86%E7%A6%BB%E5%8E%BB%E7%9A%842026",
+        "title": "三大球运动会广东男篮三连冠",
+        "url": "https://www.douyin.com/search/%E4%B8%89%E5%A4%A7%E7%90%83%E8%BF%90%E5%8A%A8%E4%BC%9A%E5%B9%BF%E4%B8%9C%E7%94%B7%E7%AF%AE%E4%B8%89%E8%BF%9E%E5%86%A0",
         "source": "抖音热搜榜",
-        "metric": "860.2万"
+        "metric": "775.0万"
       },
       {
         "rank": 1,
-        "title": "晓艳魔咒学开课",
-        "url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE",
+        "title": "同题实测DeepSeek V4.1Flash",
+        "url": "https://search.bilibili.com/all?keyword=%E5%90%8C%E9%A2%98%E5%AE%9E%E6%B5%8BDeepSeek+V4.1Flash",
         "source": "哔哩哔哩热搜",
         "metric": ""
       },
@@ -852,57 +964,57 @@
       },
       {
         "rank": 3,
-        "title": "欣小萌学到真的狗熊哆嗦毛了",
-        "url": "https://search.bilibili.com/all?keyword=%E6%AC%A3%E5%B0%8F%E8%90%8C%E5%AD%A6%E5%88%B0%E7%9C%9F%E7%9A%84%E7%8B%97%E7%86%8A%E5%93%86%E5%97%A6%E6%AF%9B%E4%BA%86",
+        "title": "B站跨晚首波舞台照释出",
+        "url": "https://search.bilibili.com/all?keyword=B%E7%AB%99%E8%B7%A8%E6%99%9A%E9%A6%96%E6%B3%A2%E8%88%9E%E5%8F%B0%E7%85%A7%E9%87%8A%E5%87%BA",
         "source": "哔哩哔哩热搜",
         "metric": ""
       },
       {
         "rank": 4,
-        "title": "FaZe老板称正在筹备大动作",
-        "url": "https://search.bilibili.com/all?keyword=FaZe%E8%80%81%E6%9D%BF%E7%A7%B0%E6%AD%A3%E5%9C%A8%E7%AD%B9%E5%A4%87%E5%A4%A7%E5%8A%A8%E4%BD%9C",
+        "title": "晓艳魔咒学开课",
+        "url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE",
         "source": "哔哩哔哩热搜",
         "metric": ""
       },
       {
         "rank": 5,
-        "title": "凹凸世界新生第二篇章开播",
-        "url": "https://search.bilibili.com/all?keyword=%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%E6%96%B0%E7%94%9F%E7%AC%AC%E4%BA%8C%E7%AF%87%E7%AB%A0%E5%BC%80%E6%92%AD",
-        "source": "哔哩哔哩热搜",
-        "metric": ""
-      },
-      {
-        "rank": 6,
-        "title": "从微表情拆解许飞厉娜告密争议",
-        "url": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%BE%AE%E8%A1%A8%E6%83%85%E6%8B%86%E8%A7%A3%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E4%BA%89%E8%AE%AE",
-        "source": "哔哩哔哩热搜",
-        "metric": ""
-      },
-      {
-        "rank": 7,
-        "title": "假如春晚小品全是网络热梗",
-        "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%98%A5%E6%99%9A%E5%B0%8F%E5%93%81%E5%85%A8%E6%98%AF%E7%BD%91%E7%BB%9C%E7%83%AD%E6%A2%97",
-        "source": "哔哩哔哩热搜",
-        "metric": ""
-      },
-      {
-        "rank": 8,
-        "title": "李佳航后悔没要陈赫送的电脑",
-        "url": "https://search.bilibili.com/all?keyword=%E6%9D%8E%E4%BD%B3%E8%88%AA%E5%90%8E%E6%82%94%E6%B2%A1%E8%A6%81%E9%99%88%E8%B5%AB%E9%80%81%E7%9A%84%E7%94%B5%E8%84%91",
-        "source": "哔哩哔哩热搜",
-        "metric": ""
-      },
-      {
-        "rank": 9,
         "title": "镇魂街项羽压制死神",
         "url": "https://search.bilibili.com/all?keyword=%E9%95%87%E9%AD%82%E8%A1%97%E9%A1%B9%E7%BE%BD%E5%8E%8B%E5%88%B6%E6%AD%BB%E7%A5%9E",
         "source": "哔哩哔哩热搜",
         "metric": ""
       },
       {
+        "rank": 6,
+        "title": "李佳航后悔没要陈赫送的电脑",
+        "url": "https://search.bilibili.com/all?keyword=%E6%9D%8E%E4%BD%B3%E8%88%AA%E5%90%8E%E6%82%94%E6%B2%A1%E8%A6%81%E9%99%88%E8%B5%AB%E9%80%81%E7%9A%84%E7%94%B5%E8%84%91",
+        "source": "哔哩哔哩热搜",
+        "metric": ""
+      },
+      {
+        "rank": 7,
+        "title": "凹凸世界新生第二篇章开播",
+        "url": "https://search.bilibili.com/all?keyword=%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%E6%96%B0%E7%94%9F%E7%AC%AC%E4%BA%8C%E7%AF%87%E7%AB%A0%E5%BC%80%E6%92%AD",
+        "source": "哔哩哔哩热搜",
+        "metric": ""
+      },
+      {
+        "rank": 8,
+        "title": "从微表情拆解许飞厉娜告密争议",
+        "url": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%BE%AE%E8%A1%A8%E6%83%85%E6%8B%86%E8%A7%A3%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E4%BA%89%E8%AE%AE",
+        "source": "哔哩哔哩热搜",
+        "metric": ""
+      },
+      {
+        "rank": 9,
+        "title": "从五条悟视角看新宿决战",
+        "url": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E4%BA%94%E6%9D%A1%E6%82%9F%E8%A7%86%E8%A7%92%E7%9C%8B%E6%96%B0%E5%AE%BF%E5%86%B3%E6%88%98",
+        "source": "哔哩哔哩热搜",
+        "metric": ""
+      },
+      {
         "rank": 10,
-        "title": "国产大模型年终报告",
-        "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%B9%B4%E7%BB%88%E6%8A%A5%E5%91%8A",
+        "title": "如何评价BLG与Diable签约",
+        "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7BLG%E4%B8%8EDiable%E7%AD%BE%E7%BA%A6",
         "source": "哔哩哔哩热搜",
         "metric": ""
       }
